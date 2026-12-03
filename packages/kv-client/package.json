@@ -46,7 +46,7 @@
     "test-run": "vitest run --passWithNoTests"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.4.5",
     "vitest": "^4.1.0"
   },
   "engines": {
